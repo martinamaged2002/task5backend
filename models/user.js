@@ -1,0 +1,19 @@
+const mongoose = require("mongoose")
+
+const User = mongoose.model('User', {
+   name: {
+      type: String,
+      required: true,
+      trim: true
+   },
+   age: {
+      type: Number,
+      default: 18
+   },
+   city: {
+      type: String
+   }
+
+})
+
+module.exports = User
